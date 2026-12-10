@@ -111,7 +111,3 @@ O arquivo `pokemonprolog6x6luiz.pl` contém equipes nomeadas (`time_a` e `time_b
 ```
 
 > **Observação:** os nomes dos tipos devem ser informados como átomos em minúsculas e sem acentos, conforme cadastrados no código (por exemplo: `eletrico`, `agua`, `psiquico`).
-
-## Escopo
-
-O sistema é uma aplicação didática de programação lógica. As simulações utilizam as relações de efetividade e as regras de pontuação implementadas no projeto; portanto, não representam todas as mecânicas presentes nos jogos oficiais de Pokémon.
