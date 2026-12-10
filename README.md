@@ -112,12 +112,6 @@ O arquivo `pokemonprolog6x6luiz.pl` contém equipes nomeadas (`time_a` e `time_b
 
 > **Observação:** os nomes dos tipos devem ser informados como átomos em minúsculas e sem acentos, conforme cadastrados no código (por exemplo: `eletrico`, `agua`, `psiquico`).
 
-## Organização e colaboração
-
-O projeto foi desenvolvido colaborativamente por uma equipe de seis integrantes. **Hebert Torres Correia da Silva atuou na coordenação e liderança da equipe**, acompanhando a produção ao longo de suas etapas e participando da organização, integração e evolução do trabalho.
-
-As atividades técnicas foram distribuídas entre os integrantes, abrangendo a construção e ampliação das relações entre os tipos, a implementação das modalidades de batalha, os cálculos de efetividade e a elaboração dos relatórios. O desenvolvimento e as decisões foram construídos de forma colaborativa.
-
 ## Escopo
 
 O sistema é uma aplicação didática de programação lógica. As simulações utilizam as relações de efetividade e as regras de pontuação implementadas no projeto; portanto, não representam todas as mecânicas presentes nos jogos oficiais de Pokémon.
